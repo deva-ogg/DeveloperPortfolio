@@ -26,6 +26,10 @@ This public capstone portfolio demonstrates the Linux, Bash, Git, REST API, docu
 - [GitHub — deva-ogg](https://github.com/deva-ogg)
 - [LinkedIn — Devanshu Bhargava](https://www.linkedin.com/in/devanshubhargava-/)
 
+## Certification
+
+- [HackerRank Python Basic Certificate](./hackerrank_python_basic.pdf)
+
 ## Evidence Screenshots
 
 ### Linux Commands
