@@ -1,0 +1,16 @@
+============================================================
+System Information Report — Devanshu Bhargava | Roll No. 2601730273 | 03 December 2026
+============================================================
+CPU Model       : 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+CPU Cores       : 8
+Memory Total    : 3.7Gi
+Memory Used     : 619Mi
+
+Top 3 Processes by CPU Usage
+----------------------------
+    PID COMMAND         %CPU %MEM
+    367 systemd         23.5  0.3
+      1 systemd         21.4  0.3
+    148 snapd           14.2  1.0
+============================================================
+Report generated successfully.
