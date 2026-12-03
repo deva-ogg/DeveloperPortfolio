@@ -45,7 +45,9 @@ This public capstone portfolio demonstrates the Linux, Bash, Git, REST API, docu
 ### Profiles and Website
 
 ![GitHub profile](./Screenshots/github_profile.png)
-![LinkedIn profile](./Screenshots/linkedin_profile.png)
+
+[LinkedIn profile](https://www.linkedin.com/in/devanshubhargava-/) — capture this page manually while signed in because LinkedIn blocks automated screenshots.
+
 ![GitHub Pages website](./Screenshots/portfolio_website.png)
 
 ## Git History
